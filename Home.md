@@ -1,1 +1,4 @@
-Welcome to the game-map-core wiki!
+How to force update submodule
+```bash
+git submodule update --recursive --remote  --force
+```
